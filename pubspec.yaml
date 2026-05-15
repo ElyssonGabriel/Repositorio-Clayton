@@ -1,0 +1,25 @@
+name: servicenow
+description: A Flutter project
+publish_to: 'none'
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  dio: ^5.0.0
+  flutter_secure_storage: ^9.0.0
+  sqflite: ^2.0.0
+  path: ^1.8.0
+  path_provider: ^2.0.0
+  connectivity_plus: ^6.0.5
+  image_picker: ^1.0.4
+  signature: ^5.4.0
+  url_launcher: ^6.2.1
+  intl: ^0.18.0
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.12.2
+  supabase: ^2.10.4
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/sql/create_tables.sql
